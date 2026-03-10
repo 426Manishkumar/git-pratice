@@ -1,3 +1,2 @@
 This is my first Git practice file.
 Git helps track project changes.
-Git helps track project changes.
